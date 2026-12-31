@@ -1,0 +1,39 @@
+{
+  "name": "studioflow-nextjs",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run verify:source && npm run verify:review-parity && npm run verify:dates && npm run verify:shell && npm run typecheck && npm run lint && npm run test && npm run build",
+    "verify:source": "node scripts/verify-source.cjs",
+    "verify:ui": "node scripts/verify-ui-fixes.cjs",
+    "verify:review-parity": "node scripts/verify-review-parity.cjs",
+    "verify:dates": "node scripts/verify-locale-dates.cjs",
+    "verify:shell": "node scripts/verify-shell-navigation.cjs"
+  },
+  "dependencies": {
+    "next": "^16.4.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.468.0",
+    "sass": "^1.93.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "^16.4.6",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

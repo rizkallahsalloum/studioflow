@@ -1,0 +1,14 @@
+@use './tokens';
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+*,*::before,*::after {box-sizing:border-box;}
+html {scroll-behavior:smooth;background:var(--sf-surface-page)}
+body {margin:0;color:var(--sf-text-primary);background:var(--sf-surface-page);font:400 14px/1.57 Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased;}
+h1,h2,h3,h4,p {margin:0;} h1,h2,h3,h4{font-family:Manrope,Inter,sans-serif;letter-spacing:-.035em;line-height:1.25;}
+a{color:inherit;text-decoration:none;} button,input,textarea,select{font:inherit;}button{cursor:pointer;}button:disabled{cursor:not-allowed;opacity:.55}
+:focus-visible{outline:3px solid var(--sf-border-focus);outline-offset:3px;}
+::selection{background:var(--sf-accent-soft);color:var(--sf-text-primary)}
+:root[dir='rtl'] body{font-family:Alexandria,'Noto Sans Arabic',sans-serif;line-height:1.75}
+:root[dir='rtl'] h1,:root[dir='rtl'] h2,:root[dir='rtl'] h3,:root[dir='rtl'] h4{font-family:Alexandria,'Noto Sans Arabic',sans-serif;letter-spacing:0;line-height:1.5}
+bdi{unicode-bidi:isolate;}
+.sr-only{position:absolute!important;clip:rect(0,0,0,0)!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;overflow:hidden!important;white-space:nowrap!important;}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

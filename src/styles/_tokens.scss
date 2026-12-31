@@ -1,0 +1,57 @@
+/* StudioFlow v2 — Figma 11 / Final Screens v2 / Concept.
+   Semantic CSS aliases correspond to Figma variables and are independent of BEM. */
+:root {
+  --sf-space-4:4px; --sf-space-8:8px; --sf-space-12:12px; --sf-space-16:16px;
+  --sf-space-20:20px; --sf-space-24:24px; --sf-space-32:32px; --sf-space-40:40px;
+  --sf-radius-8:8px; --sf-radius-12:12px; --sf-radius-16:16px;
+  --sf-radius-20:20px; --sf-radius-24:24px; --sf-radius-999:999px;
+  --sf-surface-page:#f5f5f3;
+  --sf-surface-card:#ffffff;
+  --sf-surface-raised:#fff;
+  --sf-surface-subtle:#ecedeb;
+  --sf-surface-blue:#ddeafa;
+  --sf-surface-warm:#fff0cb;
+  --sf-accent-primary:#ffb400;
+  --sf-accent-soft:#fff0cb;
+  --sf-text-primary:#101110;
+  --sf-text-secondary:#626862;
+  --sf-text-muted:#838982;
+  --sf-text-inverse:#fff;
+  --sf-text-link:#101110;
+  --sf-border-default:#e4e6e3;
+  --sf-border-strong:#b5bab4;
+  --sf-border-focus:#b87800;
+  --sf-action-primary:#101110;
+  --sf-action-primary-hover:#343735;
+  --sf-action-on-primary:#fff;
+  --sf-action-secondary:#ecedeb;
+  --sf-action-on-secondary:#101110;
+  --sf-status-success-bg:#e9f3e5;
+  --sf-status-success-text:#35744c;
+  --sf-status-warning-bg:#fff0cb;
+  --sf-status-warning-text:#544019;
+  --sf-status-danger-bg:#fdebe8;
+  --sf-status-danger-text:#a13f36;
+  --sf-status-info-bg:#e2edfb;
+  --sf-status-info-text:#345c94;
+  --sf-chart-primary:#101110;
+  --sf-chart-secondary:#ffb400;
+  --sf-chart-grid:#ecedeb;
+  color-scheme:light;
+}
+:root[data-theme='dark'] {
+  --sf-surface-page:#151615; --sf-surface-card:#232423; --sf-surface-raised:#2d2e2c;
+  --sf-surface-subtle:#343634; --sf-surface-blue:#27384c; --sf-surface-warm:#4b361c;
+  --sf-accent-primary:#ffb400; --sf-accent-soft:#554120;
+  --sf-text-primary:#f7f7f5; --sf-text-secondary:#c6c8c4; --sf-text-muted:#9fa49e;
+  --sf-text-inverse:#101110; --sf-text-link:#f7f7f5;
+  --sf-border-default:#40433e; --sf-border-strong:#727770; --sf-border-focus:#ffb400;
+  --sf-action-primary:#f7f7f5; --sf-action-primary-hover:#dededa; --sf-action-on-primary:#101110;
+  --sf-action-secondary:#373a36; --sf-action-on-secondary:#fff;
+  --sf-status-success-bg:#203e2b; --sf-status-success-text:#b5e3c4;
+  --sf-status-warning-bg:#54401c; --sf-status-warning-text:#ffe2a2;
+  --sf-status-danger-bg:#492523; --sf-status-danger-text:#ffc1ba;
+  --sf-status-info-bg:#253c58; --sf-status-info-text:#cadeff;
+  --sf-chart-primary:#f7f7f5; --sf-chart-secondary:#ffb400; --sf-chart-grid:#3d3f3d;
+  color-scheme:dark;
+}
